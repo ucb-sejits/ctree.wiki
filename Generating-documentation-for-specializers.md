@@ -1,31 +1,29 @@
-Signup at [Read the Docs](https://readthedocs.org/).
+1. Signup at [Read the Docs](https://readthedocs.org/).
+2. Follow their instructions to import your Specializer repository.
+3. Go to the advanced settings in your new project and enable use VirtualEnv so your package is installed during the build process.
+4. Execute the following commands.
 
-Follow their instructions to create a new project and add your repository.
+   ```shell
+   $ pip install Sphinx
+   $ cd /path/to/project
+   $ mkdir docs
+   $ cd docs
+   $ sphinx-quickstart
+   $ make html
+   $ cd ..
+   $ sphinx-apidoc -o docs your_module
+   $ git add docs
+   $ git commit -m "Adding sphinx generated apidocs"
+   ```
 
-Go to the advanced settings in your new project and enable use VirtualEnv so your package is installed during the build process.
+5. Add the Read the Docs Post Commit Hook to the `after-success:` section of your `.travis.yml`.  
+   It should look something like this
 
-```shell
-$ pip install Sphinx
-$ cd /path/to/project
-$ mkdir docs
-$ cd docs
-$ sphinx-quickstart
-$ make html
-$ cd ..
-$ sphinx-apidoc -o docs your_module
-$ git add docs
-$ git commit -m "Adding sphinx generated apidocs"
-```
-
-Add the Read the Docs Post Commit Hook to the `after-success:` section of your `.travis.yml`.
-
-It should look something like this
-
-```
-...
-after-success:
-  ...
-  # Post Commit Hook
-  - curl -X POST http://readthedocs.org/build/you_project_name
-  ...
-```
+   ```
+   ...
+   after-success:
+     ...
+     # Post Commit Hook
+     - curl -X POST http://readthedocs.org/build/you_project_name
+     ...
+   ```

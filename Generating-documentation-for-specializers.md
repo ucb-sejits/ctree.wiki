@@ -1,6 +1,6 @@
 1. Signup at [Read the Docs](https://readthedocs.org/).
 2. Follow their instructions to import your Specializer repository.
-3. Go to the advanced settings in your new project and enable use VirtualEnv so your package is installed during the build process.
+3. Go to the advanced settings in your new project and enable use VirtualEnv so your package is installed during the build process and also add `requirements.txt` as your requirements file.
 4. Add a `requirements.txt` file to your repository listing any dependencies for your project to be installed. I.e.
 
    ```text

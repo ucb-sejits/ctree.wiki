@@ -2,6 +2,8 @@ Signup at [Read the Docs](https://readthedocs.org/).
 
 Follow their instructions to create a new project and add your repository.
 
+Go to the advanced settings in your new project and enable use VirtualEnv so your package is installed during the build process.
+
 ```shell
 $ pip install Sphinx
 $ cd /path/to/project

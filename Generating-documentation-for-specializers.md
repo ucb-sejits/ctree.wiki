@@ -16,8 +16,7 @@
    $ git commit -m "Adding sphinx generated apidocs"
    ```
 
-5. Add the Read the Docs Post Commit Hook to the `after-success:` section of your `.travis.yml`.  
-   It should look something like this
+5. Add the Read the Docs Post Commit Hook to the `after-success:` section of your `.travis.yml`.  It should look something like this
 
    ```
    ...

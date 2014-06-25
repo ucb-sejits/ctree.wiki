@@ -3,7 +3,7 @@
 3. Go to the advanced settings in your new project and enable use VirtualEnv so your package is installed during the build process.
 4. Add a `requirements.txt` file to your repository listing any dependencies for your project to be installed. I.e.
 
-   ```txt
+   ```text
    stencil_code
    numpy>=1.8.1
    ```

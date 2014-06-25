@@ -1,21 +1,29 @@
-This is a tutorial on how to set up sphinx generated documentation for specializers hosted by Github pages.
+Signup at [Read the Docs](https://readthedocs.org/).
+
+Follow their instructions to create a new project and add your repository.
 
 ```shell
-pip install sphinx
-git clone git@github.com:ucb-sejits/stencil_code.git doc
-cd doc
-git checkout -b gh-pages
-rm -rf *
-git commit -am "Cleaning gh-pages branch"
-cd ../
-sphinx-apidoc -o doc stencil_code
-cd doc
-sphinx-quickstart
-# ...
-make html
-cp -r _build/html .
-touch .nojekyll
-git add -A .
-git commit -m "Initial sphinx apidoc commit"
-git push origin gh-pages
+$ pip install sphinx
+$ cd /path/to/project
+$ mkdir docs
+$ cd docs
+$ sphinx-quickstart
+$ make html
+$ cd ..
+$ sphinx-apidoc -o docs your_module
+$ git add docs
+$ git commit -m "Adding sphinx generated apidocs"
+```
+
+Add the Read the Docs POST COMMIT HOOK to the `after-success:` section of your `.travis.yml`.
+
+It should look something like this
+
+```
+...
+after-success:
+  ...
+  # Post Commit Hook
+  - curl -X POST http://readthedocs.org/build/stencil-code
+  ...
 ```

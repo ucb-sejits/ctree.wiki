@@ -3,7 +3,7 @@ Signup at [Read the Docs](https://readthedocs.org/).
 Follow their instructions to create a new project and add your repository.
 
 ```shell
-$ pip install sphinx
+$ pip install Sphinx
 $ cd /path/to/project
 $ mkdir docs
 $ cd docs

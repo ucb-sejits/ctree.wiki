@@ -1,13 +1,7 @@
 1. Signup at [Read the Docs](https://readthedocs.org/).
 2. Follow their instructions to import your Specializer repository.
 3. Go to the advanced settings in your new project and enable use VirtualEnv so your package is installed during the build process.
-4. Add a `requirements.txt` file to your repository listing any dependencies for your project to be installed. I.e.
-
-   ```text
-   stencil_code
-   numpy>=1.8.1
-   ```
-5. Execute the following commands.
+4. Execute the following commands.
 
    ```shell
    $ pip install Sphinx
@@ -22,7 +16,7 @@
    $ git commit -m "Adding sphinx generated apidocs"
    ```
 
-6. Add the Read the Docs Post Commit Hook to the `after-success:` section of your `.travis.yml`.  It should look something like this
+5. Add the Read the Docs Post Commit Hook to the `after-success:` section of your `.travis.yml`.  It should look something like this
 
    ```
    ...

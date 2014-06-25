@@ -6,7 +6,7 @@
    ```text
    stencil_code
    numpy>=1.8.1
-   -e git://github.com/mozilla/elasticutils.git#egg=elasticutils
+   -e git://github.com/ucb-sejits/ctree.git#egg=ctree
    ```
 5. Execute the following commands.
 

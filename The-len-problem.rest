@@ -5,3 +5,4 @@ When SEJITS parsing an AST, the following code should be parsable::
     for index in range(len(a)):
         a[index] = a[index]*2
 
+But getting the len function resolved while walking the tree is difficult.

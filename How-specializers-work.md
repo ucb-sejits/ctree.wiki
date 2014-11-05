@@ -1,0 +1,3 @@
+# How Specializers Work
+
+![](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgU0VKSVRTIEppdE1vZHVsZQoKU3BlY2lhbGl6ZXItPitQcm9qZWN0OmNvZGVnZW4KAAkHLT4AKQk6IG5ldwoKbG9vcCBmaWxlCiAgABwJK0ZpbGUAMwkgIEZpbGUtPi0ATQhzdWJtAHAGACkLAE4LbGlua19pbiAAHgplbmQKAIEjCS0-AIEWCCByZXR1cm4gaml0XwBLBwCBIAkAgUULOgAgBwBuBwoKCg&s=napkin)

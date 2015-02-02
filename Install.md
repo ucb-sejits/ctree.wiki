@@ -18,7 +18,6 @@ and finally
 conda install llvm llvmpy nose numpy
 git clone https://github.com/ucb-sejits/ctree.git
 cd ctree
-pip install -r requirements.txt
 python setup.py install
 nosetests
 ```

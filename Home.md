@@ -1,6 +1,6 @@
-Welcome to the ctree wiki!
+Welcome to the ctree developer wiki!
 
-[Installation](Installation)  
+[Setup](Setup)  
 [Generating documentation for specializers](Generating documentation for specializers)  
 [Useful resources for developing specializers](Useful resources for developing specializers)  
 [Writing natualistic for loops](The len problem)  

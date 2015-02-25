@@ -14,3 +14,16 @@ Ran 328 tests in 3.315s
 
 OK (SKIP=7)
 ```
+
+
+# Millennium Machines
+```
+$ cd /scratch
+$ mkdir personal_folder && cd personal_folder
+$ wget http://repo.continuum.io/miniconda/Miniconda-3.8.3-Linux-x86_64.sh
+$ sh Miniconda-3.8.3-Linux-x86_64.sh  # Be sure to set the install directory to your scratch folder (i.e. /scratch/personal_folder/miniconda)
+$ conda install pip nose numpy
+$ git clone git@github.com:ucb-sejits/ctree.git && cd ctree
+$ pip install -r requirements.txt
+$ nosetests
+```

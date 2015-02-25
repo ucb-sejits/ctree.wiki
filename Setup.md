@@ -1,3 +1,4 @@
+## General
 ```
 $ mkvirtualenv ctree
 $ pip install -r requirements.txt
@@ -16,7 +17,7 @@ OK (SKIP=7)
 ```
 
 
-# Millennium Machines
+## Millennium Machines
 ```
 $ cd /scratch
 $ mkdir personal_folder && cd personal_folder

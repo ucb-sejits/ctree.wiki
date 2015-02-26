@@ -10,11 +10,11 @@ will.
 
 ## Command Line Cache Controls
 The following commands must be executed from your current project directory in order to work.
-* Disabling the Cache
+* Disabling the Cache,
     We can disable the cache with the following command. This command will also clear the current cache.
-    $ ctree --disable_cache
+    `$ ctree --disable_cache
     or, more shortly,
-    $ ctree -dc
+    $ ctree -dc`
 * Enabling the Cache
     We can enable the cache with the following command.
     $ ctree --enable_cache

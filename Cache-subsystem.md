@@ -17,9 +17,9 @@ The following commands must be executed from your current project directory in o
     $ ctree -dc`
 * Enabling the Cache
     We can enable the cache with the following command.
-    $ ctree --enable_cache
-    or, more shortly,
-    $ ctree -ec
+    `$ ctree --enable_cache`
+    `or, more shortly,`
+    `$ ctree -ec`
 * Clearing the Cache
     Clearing the cache is also simple.
     $ ctree --clear_cache

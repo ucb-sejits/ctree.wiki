@@ -28,4 +28,6 @@ $ conda install pip nose numpy
 $ git clone git@github.com:ucb-sejits/ctree.git && cd ctree
 $ pip install -r requirements.txt
 $ nosetests
+# you may need to add the following either at command line or in .bashrc
+export C_INCLUDE_PATH=/usr/local/cuda/include
 ```

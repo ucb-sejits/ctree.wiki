@@ -18,7 +18,7 @@ OK (SKIP=7)
 
 
 ## Millennium Machines
-NOTE: Generate an ssh key and add it to your github account (https://help.github.com/articles/generating-ssh-keys/) or use the https repo url (https://github.com/ucb-sejits/ctree.git) for the `git clone` step.
+**NOTE**: Generate an ssh key and add it to your github account (https://help.github.com/articles/generating-ssh-keys/) or use the https repo url (https://github.com/ucb-sejits/ctree.git) for the `git clone` step.
 ```
 $ cd /scratch
 $ mkdir personal_folder && cd personal_folder

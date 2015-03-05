@@ -43,7 +43,7 @@ compilation terminated.
 You need to add the location of the OpenCL header to your include path, i.e (for a19)
 
 ```shell
-export C_INCLUDE_PATH=/usr/local/cuda/include
+export C_INCLUDE_PATH=/usr/local/cuda/include:$C_INCLUDE_PATH
 ```
 
 You can put this in your `.bashrc` and source it when you log in.

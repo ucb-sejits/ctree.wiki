@@ -23,7 +23,9 @@ OK (SKIP=7)
 $ cd /scratch
 $ mkdir personal_folder && cd personal_folder
 $ wget http://repo.continuum.io/miniconda/Miniconda-3.8.3-Linux-x86_64.sh
-$ sh Miniconda-3.8.3-Linux-x86_64.sh  # Be sure to set the install directory to your scratch folder (i.e. /scratch/personal_folder/miniconda)
+$ sh Miniconda-3.8.3-Linux-x86_64.sh  
+# Be sure to set the install directory to your scratch folder (i.e. /scratch/personal_folder/miniconda)
+# Also be sure to append the install directory to your path
 $ exec bash
 $ conda install pip nose numpy
 $ git clone git@github.com:ucb-sejits/ctree.git && cd ctree

@@ -36,10 +36,11 @@ If you see this error
 #include <CL/cl.h>
                   ^
 compilation terminated.
+```
 
 You need to add the location of the OpenCL header to your include path, i.e (for a19)
 
-```
+```shell
 export C_INCLUDE_PATH=/usr/local/cuda/include
 ```
 
